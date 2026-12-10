@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .circle{
+            border-radius:50%;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .black{
+            width:320px;
+            height:320px;
+            background-color:black;
+        }
+        .blue{
+            width:270px;
+            height:270px;
+            background-color:rgba(19, 84, 181, 0.894);
+        }
+        .red{
+            width:180px;
+            height:180px;
+            background-color:red;
+        }
+        .yellow{
+            width:90px;
+            height:90px;
+            background-color:yellow;
+        }
+        .arc{
+            border-radius: 500px 500px 0 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+        }
+        .violet{
+            width:420px;
+            height:210px;
+            background-color:violet;
+        }
+        .indigo{
+            width:380px;
+            height:190px;
+            background-color:indigo;
+        }
+        .blu{
+            width:340px;
+            height:170px;
+            background-color:blue;
+        }
+        .green{
+            width:300px;
+            height:150px;
+            background-color:green;
+        }
+        .yell{
+            width:260px;
+            height:120px;
+            background-color:yellow;
+        }
+        .orange{
+            width:220px;
+            height:110px;
+            background-color:orange;
+        }
+        .redarc{
+            width:180px;
+            height:90px;
+            background-color:red;
+        }
+        .sky{
+            width:140px;
+            height:70px;
+            background-color:white;
+        }
+        .container{
+            display:flex;
+            gap:20px;
+        }
+        .box{
+            height:150px;
+            flex: 1;
+            background-color:skyblue;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+        @media (max-width: 1000px){
+            .box{
+                flex: 0 0 calc(33.33% - 14px);
+            }
+        }
+        @media (max-width: 600px){
+            .box{
+                flex:0 0 calc(50% - 10px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Archery Board</h2>
+    <div class="black circle">
+        <div class="blue circle">
+            <div class="red circle">
+                <div class="yellow circle"></div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <h2>Rainbow</h2>
+    <div class="arc violet">
+        <div class="arc indigo">
+            <div class="arc blu">
+                <div class="arc green">
+                    <div class="arc yell">
+                        <div class="arc orange">
+                            <div class="arc redarc">
+                                <div class="arc sky"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="container">
+        <div class="box box1">box1</div>
+        <div class="box box2">box2</div>
+        <div class="box box3">box3</div>
+        <div class="box box4">box4</div>
+        <div class="box box5">box5</div>
+        <div class="box box6">box6</div>
+    </div>
+</body>
+</html>
